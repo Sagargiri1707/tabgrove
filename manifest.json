@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Tabgrove",
+  "version": "2.0.2",
+  "minimum_chrome_version": "121",
+  "description": "Find, switch, sleep and close tabs across windows. See tab activity and device memory.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "system.memory",
+    "favicon",
+    "alarms",
+    "tabGroups",
+    "sessions",
+    "idle",
+    "scripting"
+  ],
+  "icons": {
+    "16": "16.png",
+    "32": "32.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "action": {
+    "default_title": "Open Tabgrove"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "optional_permissions": [
+    "notifications"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "commands": {
+    "palette": {
+      "suggested_key": {
+        "default": "Alt+Shift+K"
+      },
+      "description": "Open Tabgrove commands"
+    }
+  }
+}

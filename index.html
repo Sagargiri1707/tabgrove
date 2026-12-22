@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tabgrove</title><link rel="icon" href="32.png"><link rel="stylesheet" href="style.css"><script defer src="shared.js"></script><script defer src="dashboard.js"></script><script defer src="studio.js"></script><script defer src="insights.js"></script><script defer src="intelligence.js"></script></head>
+<body>
+<header><div class="wrap"><img src="logo.svg" width="34" alt="">Tabgrove<div id="pages"><button data-page="Tabs">Tabs</button><button data-page="Library">Library</button><button data-page="Insights">Insights</button><button data-page="Settings">Settings</button></div><span class="live">Live</span><button id="refresh" title="Refresh" data-icon="refresh"></button><button id="help" title="About Tabgrove" data-icon="help"></button><button id="theme" title="Switch to dark mode" aria-label="Switch to dark mode"></button></div></header>
+<main class="wrap">
+<div id="home"><section><article><h1>Tab overview</h1><div id="stats"></div></article>
+<aside><strong><i data-icon="ram"></i> System RAM</strong><button title="About memory" id="info" data-icon="info"></button>
+<div id="ram">Loading…</div><progress max="100"></progress><small id="free"></small></aside></section>
+<div id="tools"><button id="health"></button><button id="light">Lightweight mode</button><button id="focus">Focus mode</button><button id="undo" hidden></button><button id="organize">Organize</button><button id="save">Save workspace</button><button id="ask">Ask tabs</button><button id="commands">Commands <kbd>⌥ ⇧ K</kbd></button></div>
+<nav><label><i data-icon="search"></i><input type="search" id="search" placeholder="Search tabs or URLs" aria-label="Search tabs or URLs"><kbd>/</kbd></label>
+<select id="windows" aria-label="Window"></select><select id="sort" aria-label="Sort tabs"><option>Window order</option><option>Last active</option><option>Oldest opened</option><option>Site A–Z</option></select>
+<button class="primary" id="sleep" data-icon="moon">Sleep idle tabs</button></nav>
+<div class="panel">
+<div id="filters"></div>
+<div id="bulk" hidden><strong></strong><button id="clear">Clear</button><button id="store">Save</button><button id="park">Park</button><button id="snooze">Snooze</button><button id="brief">Summarize</button><button id="group">Group</button><button id="nap" data-icon="moon">Sleep</button><button id="closeTabs" data-icon="close">Close</button></div>
+<div class="row headings"><input id="all" type="checkbox" aria-label="Select visible tabs"><span>Tab</span><span class="win">Window</span><span>Status</span><span class="opened">Opened</span><span class="last">Last active</span><span>Actions</span></div>
+<div id="rows"></div></div>
+<footer></footer>
+</div><div id="view" hidden></div></main>
+<dialog id="sheet"><div class="line"><h2 id="sheetTitle"></h2><button id="dismiss" aria-label="Dismiss">✕</button></div><div id="body"></div></dialog>
+<dialog id="confirm"><h2 id="question"></h2><p id="detail"></p><div id="review"></div><form method="dialog"><button value="cancel">Cancel</button><button class="primary" value="ok">OK</button></form></dialog>
+<output hidden></output>
+</body></html>
